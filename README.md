@@ -25,5 +25,5 @@
 ---
 
 <div align="center">
-  <img src="https://i.imgur.com/2eW6KZw.png" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=200&section=header&text=synk-gg&fontSize=50&fontAlign=50&fontColor=ffffff&animation=fadeIn" width="100%"/>
 </div>
